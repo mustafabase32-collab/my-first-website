@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plate Pilot | إدارة مطعمك بذكاء</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  background:#fff;
+  color:#111;
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 8%;
+  border-bottom:1px solid #eee;
+}
+.logo {
+  direction:ltr;
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+.logo span { color:#888; }
+nav a {
+  text-decoration:none;
+  color:#111;
+  font-size:14px;
+}
+.hero {
+  text-align:center;
+  padding:110px 20px 100px;
+  max-width:950px;
+  margin:auto;
+}
+.tag {
+  display:inline-block;
+  border:1px solid #ddd;
+  border-radius:30px;
+  padding:5px 15px;
+  font-size:12px;
+  margin-bottom:25px;
+  color:#555;
+}
+h1 {
+  font-size:clamp(43px,8vw,76px);
+  line-height:1.15;
+  letter-spacing:-3px;
+  margin-bottom:25px;
+}
+h1 span { color:#888; }
+.hero p {
+  color:#666;
+  max-width:550px;
+  margin:0 auto 32px;
+  font-size:17px;
+}
+.btn {
+  display:inline-block;
+  background:#111;
+  color:white;
+  padding:14px 29px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover { background:#444; transform:translateY(-2px); }
+.section {
+  padding:85px 8%;
+}
+.dark {
+  background:#111;
+  color:white;
+}
+.section-title {
+  font-size:36px;
+  margin-bottom:12px;
+}
+.subtitle {
+  color:#888;
+  margin-bottom:40px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.card {
+  border:1px solid #e8e8e8;
+  border-radius:12px;
+  padding:28px;
+  transition:.25s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  border-color:#888;
+}
+.dark .card { border-color:#333; }
+.card .number {
+  font-size:13px;
+  color:#999;
+  margin-bottom:20px;
+}
+.card h3 { font-size:20px; margin-bottom:10px; }
+.card p { color:#888; font-size:14px; }
+.dark .card p { color:#aaa; }
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  margin-top:40px;
+  text-align:center;
+}
+.stat strong {
+  display:block;
+  font-size:28px;
+}
+.stat span { color:#888; font-size:13px; }
+.contact {
+  text-align:center;
+  padding:100px 20px;
+}
+.contact h2 { font-size:42px; margin-bottom:15px; }
+.contact p { color:#777; margin-bottom:25px; }
+footer {
+  padding:25px 8%;
+  border-top:1px solid #eee;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  color:#888;
+  font-size:12px;
+}
+@media(max-width:600px) {
+  nav { padding:18px 5%; }
+  .hero { padding:85px 20px; }
+  .section { padding:65px 6%; }
+  .stats { grid-template-columns:1fr; gap:25px; }
+  h1 { letter-spacing:-2px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">PLATE<span>PILOT.</span></div>
+  <a href="#services">خدماتنا</a>
+</nav>
+
+<header class="hero">
+  <div class="tag">نظام ذكي لإدارة المطاعم</div>
+  <h1>مطعمك.<br><span>تحت السيطرة.</span></h1>
+  <p>
+    Plate Pilot يساعدك على إدارة عمليات مطعمك،
+    متابعة المصاريف والمبيعات، وتنظيم فريق العمل
+    من مكان واحد.
+  </p>
+  <a class="btn" href="#services">اكتشف خدماتنا ←</a>
+</header>
+
+<section class="section dark" id="services">
+  <h2 class="section-title">كل شيء في مكان واحد.</h2>
+  <p class="subtitle">أدوات تساعدك على إدارة مطعمك بطريقة أسهل.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="number">01 / SALES</div>
+      <h3>المبيعات</h3>
+      <p>تابع مبيعاتك اليومية والشهرية واعرف أداء مطعمك.</p>
+    </div>
+    <div class="card">
+      <div class="number">02 / EXPENSES</div>
+      <h3>المصاريف</h3>
+      <p>سجل المصاريف وراقب أين تذهب أموال مطعمك.</p>
+    </div>
+    <div class="card">
+      <div class="number">03 / TEAM</div>
+      <h3>إدارة الموظفين</h3>
+      <p>نظم الموظفين والإجازات والغياب وساعات العمل.</p>
+    </div>
+    <div class="card">
+      <div class="number">04 / BRANCHES</div>
+      <h3>الفروع</h3>
+      <p>تابع عمليات فروع مطعمك من لوحة إدارة واحدة.</p>
+    </div>
+    <div class="card">
+      <div class="number">05 / REPORTS</div>
+      <h3>التقارير</h3>
+      <p>احصل على رؤية أوضح لأداء عملك ونتائجه.</p>
+    </div>
+    <div class="card">
+      <div class="number">06 / INVENTORY</div>
+      <h3>المشتريات والمخزون</h3>
+      <p>نظم مشترياتك وتابع احتياجات مطعمك.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">إدارة أفضل. قرارات أذكى.</h2>
+  <p class="subtitle">ركز على تطوير مطعمك، واترك التنظيم لـ Plate Pilot.</p>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>01</strong>
+      <span>منصة واحدة</span>
+    </div>
+    <div class="stat">
+      <strong>24/7</strong>
+      <span>وصول إلى بياناتك</span>
+    </div>
+    <div class="stat">
+      <strong>∞</strong>
+      <span>إمكانيات للنمو</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>جاهز لتطوير مطعمك؟</h2>
+  <p>ابدأ بتنظيم أعمالك مع Plate Pilot.</p>
+  <a class="btn" href="mailto:hello@platepilot.com">
+    تواصل معنا
+  </a>
+</section>
+
+<footer>
+  <div class="logo">PLATE<span>PILOT.</span></div>
+  <div>© 2026 Plate Pilot. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({behavior:'smooth'});
+    }
+  });
+});
+</script>
+
+</body>
+</html>
